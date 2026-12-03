@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<link rel="stylesheet" href="estilo.css">
+<title>IMC</title>
+</head>
+
+<body>
+
+    <div id="contenedor">
+        <h1>Ingresá tus datos para calcular tu índice de masa corporal</h1>
+
+        <form action="" id="formulario">
+
+            <div>
+                <div id="error"></div>
+                <label for="">Altura <small><i>(en mt)</i></small></label>
+                <input type="number" name="altura" id="altura" placeholder="Ej: 1.70" step="0.01" required>
+
+                <label for="">Peso <small><i>(en en kg)</i></small></label>
+                <input type="number" name="peso" id="peso" placeholder="Ej: 80" required>
+
+                <p>Tu clasificación de IMC es: <span id="resultado"></span></p>
+            </div>
+
+            <button>Calcular</button>
+            <button>Limpiar</button>
+    </div>
+    <script src="js.js"></script>
+</body>
+
+
+
+</html>
