@@ -2,23 +2,39 @@ let calcular = document.getElementsByTagName('button')[0]; //RE IMPORTANTE EL [0
 
 calcular.addEventListener('click', calculo);
 
-function calculo() {
+function calculo(e) {
+    e.preventDefault();
+
+    let limpiar = document.getElementsByTagName('button')[1]; //para poder tomar al otro boton
+    limpiar.addEventListener('click', () => {
+        resultado.textContent = "";
+        msjError.textContent = "";
+        alturaInput.value = "";
+        pesoInput.value = "";
+        pesoInput.style.border = "";
+        alturaInput.style.border = "";
+        resultado.dataset.estado = "default";
+    })
+
     let alturaInput = document.getElementById('altura');
     let pesoInput = document.getElementById('peso');
     let resultado = document.getElementById('resultado');
+    let msjError = document.querySelector('#error');
 
     if (alturaInput.value == "") {
         alturaInput.style.border = "1px solid red";
-        alturaInput.style.boxShadow = "3px 3px 3px red";
+        msjError.textContent = "Campo/s requerido/s.";
     } else {
         alturaInput.style.border = "";
+        msjError.textContent = " ";
     }
 
     if (pesoInput.value == "") {
         pesoInput.style.border = "1px solid red";
-        pesoInput.style.boxShadow = "3px 3px 3px red";
+        msjError.textContent = "Campo/s requerido/s.";
     } else {
         pesoInput.style.border = "";
+        msjError.textContent = "";
     }
 
 
@@ -31,27 +47,24 @@ function calculo() {
         operacion = parseFloat(parseInt(pesoInput.value) / calculoAltura);
 
         if (operacion < 18.50) {
-            resultado.value = "Bajo peso";
+            resultado.textContent = "Bajo peso";
+            resultado.dataset.estado = 'bajo';
         } else if ((operacion >= 18.50) && (operacion < 24.90)) {
-            resultado.value = "Peso normal";
+            resultado.textContent = "Peso normal";
+            resultado.dataset.estado = 'normal';
         } else if ((operacion >= 25.00) && (operacion < 29.90)) {
-            resultado.value = "Sobrepeso";
+            resultado.textContent = "Sobrepeso";
+            resultado.dataset.estado = 'sobrepeso';
         } else if ((operacion >= 30.00) && (operacion < 34.90)) {
-            resultado.value = "Obesidad clase I";
+            resultado.textContent = "Obesidad clase I";
+            resultado.dataset.estado = 'obI';
         } else if ((operacion >= 35.00) && (operacion < 39.90)) {
-            resultado.value = "Obesidad clase II";
+            resultado.textContent = "Obesidad clase II";
+            resultado.dataset.estado = 'obII';
         } else if ((operacion >= 40.00)) {
-            resultado.value = "Obesidad clase III";
+            resultado.textContent = "Obesidad clase III";
+            resultado.dataset.estado = 'obIII';
         }
     }
-
-    let limpiar = document.getElementsByTagName('button')[1]; //para poder tomar al otro boton
-    limpiar.addEventListener('click', ()=>{
-        resultado.value = "";
-        alturaInput.value = "";
-        pesoInput.value = "";
-        pesoInput.style.border = "";
-        alturaInput.style.border = "";
-    })
 
 }
