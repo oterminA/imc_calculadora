@@ -1,0 +1,28 @@
+{
+  "name": "imc_calculadora",
+  "version": "1.0.0",
+  "description": "Este proyecto es muy básico ya que solo usa HTML, CSS y JavaScript. Se accede a él através de su 'github page'. \r No hay estructura de carpetas porque eso no permite que la github page funcione.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/oterminA/imc_calculadora.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/oterminA/imc_calculadora/issues"
+  },
+  "homepage": "https://github.com/oterminA/imc_calculadora#readme",
+  "dependencies": {
+    "@capacitor/android": "^9.1.1",
+    "@capacitor/core": "^9.1.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.1.1"
+  }
+}
