@@ -1,4 +1,8 @@
-# Calculadora de Índice de Masa Corporal
+# Calculadora de Índice de Masa Corporal (IMC)
 
-Este proyecto es muy básico ya que solo usa HTML, CSS y JavaScript. Se accede a él através de su 'github page'. 
-No hay estructura de carpetas porque eso no permite que la github page funcione.
+Aplicación web desarrollada con HTML, CSS y JavaScript para calcular el Índice de Masa Corporal de forma rápida.
+
+* **Versión Web (GitHub Pages):** [Abrir calculadora](https://otermina.github.io/imc_calculadora/)
+* **Aplicación para Android:** [Descargar APK (v1.0.0)](https://github.com/oterminA/imc_calculadora/releases/tag/v1.0.0)
+
+> **Nota sobre la estructura del repositorio:** Los archivos principales (`index.html`, CSS y JS) se mantienen directamente en la raíz del proyecto para permitir el despliegue automático en GitHub Pages.
