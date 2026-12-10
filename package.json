@@ -4,7 +4,8 @@
   "description": "Este proyecto es muy básico ya que solo usa HTML, CSS y JavaScript. Se accede a él através de su 'github page'. \r No hay estructura de carpetas porque eso no permite que la github page funcione.",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "sync": "if not exist www mkdir www && copy *.html www\\ && copy *.css www\\ && copy *.js www\\ && npx cap sync android"
   },
   "repository": {
     "type": "git",
